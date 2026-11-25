@@ -1,0 +1,4 @@
+PM2.5_RMSE,PM2.5_MAE,PM2.5_MAPE(%),PM2.5_R2,PM2.5_Peak_RMSE,AQI_RMSE,AQI_MAE,AQI_MAPE(%),AQI_R2,AQI_Peak_RMSE,AQI_Category_Acc(%),AQI_Category_F1(%),Feature_Set,Model,Train_Time(s)
+19.11,10.338,17.92,0.9577,26.604,19.686,12.107,11.69,0.9543,21.585,79.43,79.73,1. Chỉ Chất ô nhiễm (7 biến),,
+18.428,10.032,17.07,0.9607,25.571,19.062,12.013,11.75,0.9572,20.864,78.84,79.12,2. + Khí tượng & Thời gian (18 biến),,
+17.597,9.71,17.55,0.9641,24.006,18.322,11.507,11.55,0.9604,19.561,80.36,80.66,3. + Không gian đa trạm (22 biến),CNN-BiLSTM-Attention,26.1

@@ -1,0 +1,24 @@
+# Không đẩy các tài liệu ôn tập vấn đáp & slide cá nhân lên Git
+CAM_NANG_VAN_DAP_A_Z.md
+Slide_Thuyet_Trinh_va_Bao_Cao.md
+bao_cao_do_an_cnn_lstm.md
+*van_dap*
+*Slide*
+*.docx
+*.pptx
+*.pdf
+
+# Python cache & environments
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+.ipynb_checkpoints/
+
+# File nén dung lượng lớn và file rác trong data/raw
+data/raw/*.zip
+data/raw/*.JPG
+data/raw/data.csv
+data/raw/test.csv
